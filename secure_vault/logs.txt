@@ -1,0 +1,2 @@
+Welcome to logs
+2025-09-30 08:12:00 - SECRET
